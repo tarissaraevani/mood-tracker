@@ -1,9 +1,9 @@
-<svg width="70" height="70" viewBox="0 0 70 70" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect x="5.578" width="64" height="64" rx="22.8571" transform="rotate(5 5.578 0)" fill="#B49AF2"/>
-<circle cx="23.3106" cy="26.7903" r="3.42857" fill="#1F2937"/>
-<circle cx="47.2192" cy="28.882" r="3.42857" fill="#1F2937"/>
-<path d="M17.2479 23.9654L29.1311 19.269" stroke-width="2.62857" stroke-linecap="round" stroke-linejoin="round" stroke="#1F2937"/>
-<path d="M53.6803 27.1528L42.7932 20.4642" stroke-width="2.62857" stroke-linecap="round" stroke-linejoin="round" stroke="#1F2937"/>
-<path d="M18.771 45.8959C22.0062 43.8845 25.0423 44.1501 27.8791 46.6928C30.7159 49.2354 33.7519 49.501 36.9871 47.4896C40.2224 45.4782 43.2584 45.7438 46.0952 48.2865" stroke-width="2.28571" stroke-linecap="round" stroke-linejoin="round" stroke="#1F2937"/>
-<ellipse cx="58.3125" cy="20.1012" rx="2.85714" ry="4" transform="rotate(5 58.3125 20.1012)" fill="white" fill-opacity="0.8"/>
+<svg width="90" height="90" viewBox="0 0 90 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="89.4359" height="89.4359" rx="31.9414" fill="#B49AF2"/>
+<circle cx="27.9487" cy="35.1355" r="4.79121" fill="#1F2937"/>
+<circle cx="61.4872" cy="35.1355" r="4.79121" fill="#1F2937"/>
+<path d="M19.1648 31.9414L35.1355 23.956" stroke-width="3.67326" stroke-linecap="round" stroke-linejoin="round" stroke="#1F2937"/>
+<path d="M70.271 31.9414L54.3004 23.956" stroke-width="3.67326" stroke-linecap="round" stroke-linejoin="round" stroke="#1F2937"/>
+<path d="M23.9561 62.2857C28.2149 59.0916 32.4738 59.0916 36.7326 62.2857C40.9915 65.4798 45.2503 65.4798 49.5092 62.2857C53.768 59.0916 58.0269 59.0916 62.2857 62.2857" stroke-width="3.19414" stroke-linecap="round" stroke-linejoin="round" stroke="#1F2937"/>
+<ellipse cx="75.8608" cy="21.5604" rx="3.99267" ry="5.58974" fill="white" fill-opacity="0.8"/>
 </svg>
