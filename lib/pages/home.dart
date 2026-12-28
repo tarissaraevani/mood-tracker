@@ -227,7 +227,14 @@ class HomePage extends StatelessWidget {
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         // spacing: 16,
                         children: [
-                          SvgPicture.asset('assets/moods/mood-calm.svg', width: 44, height: 44),
+                          ClipRRect(
+                            borderRadius: BorderRadius.circular(20),
+                            child: SvgPicture.asset(
+                              'assets/moods/mood-calm.svg',
+                              width: 44,
+                              height: 44,
+                            ),
+                          ),
                           Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             spacing: 4,
