@@ -9,6 +9,7 @@ class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: Colors.white,
       body: Padding(
         padding: const EdgeInsets.fromLTRB(24, 64, 24, 24),
         child: Column(
@@ -695,7 +696,7 @@ class HomePage extends StatelessWidget {
                     MaterialPageRoute(builder: (context) => const EditPage()),
                   );
                 },
-                child: const Icon(Icons.add, color: Color(0xFFE4DEF7)),
+                child: const Icon(Icons.add_rounded, color: Color(0xFFE4DEF7)),
                 // child: SvgPicture.asset('assets/Icon/Plus.svg'),
               ),
             ),
