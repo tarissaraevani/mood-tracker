@@ -1,6 +1,9 @@
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:material_ui/material_ui.dart';
+
 import 'package:mood_tracker/pages/home.dart';
+import 'package:mood_tracker/models/editmoodcard.dart';
+import 'package:mood_tracker/models/selectedmoodcard.dart';
 
 class EditPage extends StatelessWidget {
   const EditPage({super.key});
@@ -33,10 +36,10 @@ class EditPage extends StatelessWidget {
                     style: TextStyle(
                       fontSize: 18,
                       fontWeight: FontWeight.w600,
-                      color: Color(0xFF111827)
+                      color: Color(0xFF111827),
                     ),
                   ),
-                  SizedBox.square(dimension: 40)
+                  SizedBox.square(dimension: 40),
                 ],
               ),
 
@@ -55,7 +58,7 @@ class EditPage extends StatelessWidget {
                           style: TextStyle(
                             fontSize: 13,
                             fontWeight: FontWeight.w500,
-                            color: Color(0xFF6B7280)
+                            color: Color(0xFF6B7280),
                           ),
                         ),
                         Container(
@@ -68,7 +71,7 @@ class EditPage extends StatelessWidget {
                             border: Border.all(
                               color: const Color(0xFFE5E7EB),
                               width: 1,
-                            )
+                            ),
                           ),
                           child: const Row(
                             children: [
@@ -79,10 +82,10 @@ class EditPage extends StatelessWidget {
                               ),
                               Icon(Icons.keyboard_arrow_down, size: 20),
                             ],
-                          )
-                        )
-                      ]
-                    )
+                          ),
+                        ),
+                      ],
+                    ),
                   ),
 
                   // bagaimana perasaanmu
@@ -92,11 +95,12 @@ class EditPage extends StatelessWidget {
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text('Bagaimana perasaanmu?',
-                        style: TextStyle(
+                        Text(
+                          'Bagaimana perasaanmu?',
+                          style: TextStyle(
                             fontSize: 13,
                             fontWeight: FontWeight.w500,
-                            color: Color(0xFF6B7280)
+                            color: Color(0xFF6B7280),
                           ),
                         ),
                         Column(
@@ -106,193 +110,23 @@ class EditPage extends StatelessWidget {
                             Row(
                               mainAxisAlignment: MainAxisAlignment.spaceBetween,
                               children: [
-                                // senang
-                                Container(
-                                  width: 106, height: 100,
-                                  padding: const EdgeInsets.symmetric(vertical: 8),
-                                  decoration: BoxDecoration(
-                                    color: Color(0xFFFFC247),
-                                    borderRadius: BorderRadius.circular(12),
-                                    border: Border.all(
-                                      color: Color(0xFFFFC247),
-                                      width: 2
-                                    )
-                                  ),
-                                  child: Column(
-                                    mainAxisAlignment: MainAxisAlignment.center,
-                                    spacing: 4,
-                                    children: [
-                                      SvgPicture.asset('assets/moods/mood-happy.svg', width: 44, height: 44),
-                                      Text(
-                                        'Senang',
-                                        style: TextStyle(
-                                          fontSize: 12,
-                                          fontWeight: FontWeight.w600,
-                                          color: Color(0xFF111827)
-                                        ),
-                                      )
-                                    ],
-                                  ),
-                                ),
-
-                                // sedih
-                                Container(
-                                  width: 106, height: 100,
-                                  padding: const EdgeInsets.symmetric(vertical: 8),
-                                  decoration: BoxDecoration(
-                                    color: Color(0xFFFFFFFF),
-                                    borderRadius: BorderRadius.circular(12),
-                                    border: Border.all(
-                                      color: Color(0xFFE5E7EB),
-                                      width: 1
-                                    )
-                                  ),
-                                  child: Column(
-                                    mainAxisAlignment: MainAxisAlignment.center,
-                                    spacing: 4,
-                                    children: [
-                                      SvgPicture.asset('assets/moods/mood-sad.svg', width: 44, height: 44),
-                                      Text(
-                                        'Sedih',
-                                        style: TextStyle(
-                                          fontSize: 12,
-                                          fontWeight: FontWeight.w500,
-                                          color: Color(0xFF6B7280)
-                                        ),
-                                      )
-                                    ],
-                                  ),
-                                ),
-                                
-                                // marah
-                                Container(
-                                  width: 106, height: 100,
-                                  padding: const EdgeInsets.symmetric(vertical: 8),
-                                  decoration: BoxDecoration(
-                                    color: Color(0xFFFFFFFF),
-                                    borderRadius: BorderRadius.circular(12),
-                                    border: Border.all(
-                                      color: Color(0xFFE5E7EB),
-                                      width: 1
-                                    )
-                                  ),
-                                  child: Column(
-                                    mainAxisAlignment: MainAxisAlignment.center,
-                                    spacing: 4,
-                                    children: [
-                                      SvgPicture.asset('assets/moods/mood-angry.svg', width: 44, height: 44),
-                                      Text(
-                                        'Marah',
-                                        style: TextStyle(
-                                          fontSize: 12,
-                                          fontWeight: FontWeight.w500,
-                                          color: Color(0xFF6B7280)
-                                        ),
-                                      )
-                                    ],
-                                  ),
-                                ),
-
+                                SelectedMoodCard(mood: 'assets/moods/mood-happy.svg', title: 'Senang', color: Color(0xFFFFC247)),
+                                EditMoodCard(mood: 'assets/moods/mood-sad.svg', title: 'Sedih'),
+                                EditMoodCard(mood: 'assets/moods/mood-angry.svg', title: 'Marah')
                               ],
                             ),
-                            // row 2
                             Row(
                               mainAxisAlignment: MainAxisAlignment.spaceBetween,
                               children: [
-                                // tenang
-                                Container(
-                                  width: 106, height: 100,
-                                  padding: const EdgeInsets.symmetric(vertical: 8),
-                                  decoration: BoxDecoration(
-                                    color: Color(0xFFFFFFFF),
-                                    borderRadius: BorderRadius.circular(12),
-                                    border: Border.all(
-                                      color: Color(0xFFE5E7EB),
-                                      width: 1
-                                    )
-                                  ),
-                                  child: Column(
-                                    mainAxisAlignment: MainAxisAlignment.center,
-                                    spacing: 4,
-                                    children: [
-                                      SvgPicture.asset('assets/moods/mood-calm.svg', width: 44, height: 44),
-                                      Text(
-                                        'Tenang',
-                                        style: TextStyle(
-                                          fontSize: 12,
-                                          fontWeight: FontWeight.w500,
-                                          color: Color(0xFF6B7280)
-                                        ),
-                                      )
-                                    ],
-                                  ),
-                                ),
-
-                                // cemas
-                                Container(
-                                  width: 106, height: 100,
-                                  padding: const EdgeInsets.symmetric(vertical: 8),
-                                  decoration: BoxDecoration(
-                                    color: Color(0xFFFFFFFF),
-                                    borderRadius: BorderRadius.circular(12),
-                                    border: Border.all(
-                                      color: Color(0xFFE5E7EB),
-                                      width: 1
-                                    )
-                                  ),
-                                  child: Column(
-                                    mainAxisAlignment: MainAxisAlignment.center,
-                                    spacing: 4,
-                                    children: [
-                                      SvgPicture.asset('assets/moods/mood-anxious.svg', width: 44, height: 44),
-                                      Text(
-                                        'Cemas',
-                                        style: TextStyle(
-                                          fontSize: 12,
-                                          fontWeight: FontWeight.w500,
-                                          color: Color(0xFF6B7280)
-                                        ),
-                                      )
-                                    ],
-                                  ),
-                                ),
-                                
-                                // bersemangat
-                                Container(
-                                  width: 106, height: 100,
-                                  padding: const EdgeInsets.symmetric(vertical: 8),
-                                  decoration: BoxDecoration(
-                                    color: Color(0xFFFFFFFF),
-                                    borderRadius: BorderRadius.circular(12),
-                                    border: Border.all(
-                                      color: Color(0xFFE5E7EB),
-                                      width: 1
-                                    )
-                                  ),
-                                  child: Column(
-                                    mainAxisAlignment: MainAxisAlignment.center,
-                                    spacing: 4,
-                                    children: [
-                                      SvgPicture.asset('assets/moods/mood-excited.svg', width: 44, height: 44),
-                                      Text(
-                                        'Bersemangat',
-                                        style: TextStyle(
-                                          fontSize: 12,
-                                          fontWeight: FontWeight.w500,
-                                          color: Color(0xFF6B7280)
-                                        ),
-                                      )
-                                    ],
-                                  ),
-                                ),
-
+                                EditMoodCard(mood: 'assets/moods/mood-calm.svg', title: 'Tenang'),
+                                EditMoodCard(mood: 'assets/moods/mood-anxious.svg', title: 'Cemas'),
+                                EditMoodCard(mood: 'assets/moods/mood-excited.svg', title: 'Bersemangat')
                               ],
-                            )
-
+                            ),                            
                           ],
-                        )
+                        ),
                       ],
-                    )
+                    ),
                   ),
 
                   // catatan
@@ -302,11 +136,12 @@ class EditPage extends StatelessWidget {
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text('Catatan (opsional)',
-                        style: TextStyle(
+                        Text(
+                          'Catatan (opsional)',
+                          style: TextStyle(
                             fontSize: 13,
                             fontWeight: FontWeight.w500,
-                            color: Color(0xFF6B7280)
+                            color: Color(0xFF6B7280),
                           ),
                         ),
                         Container(
@@ -318,20 +153,20 @@ class EditPage extends StatelessWidget {
                             border: Border.all(
                               color: const Color(0xFFE5E7EB),
                               width: 1,
-                            )
+                            ),
                           ),
                           child: Text(
                             'Hari ini benar-benar menyenangkan! Ketemu teman lama dan ngobrol banyak hal seru.',
                             style: TextStyle(
                               fontSize: 14,
                               fontWeight: FontWeight.w400,
-                              color: Color(0xFF111827)
+                              color: Color(0xFF111827),
                             ),
-                          )
-                        )
-                      ]
-                    )
-                  )
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
                 ],
               ),
 
@@ -367,40 +202,4 @@ class EditPage extends StatelessWidget {
       ),
     );
   }
-  //   @override
-  //   Widget build(BuildContext context) {
-  //     return Scaffold(
-  //       appBar: AppBar(
-  //         backgroundColor: Colors.pink,
-  //         toolbarHeight: 40,
-  //         title: Text(
-  //           "Tambah Mood",
-  //           style: TextStyle(
-  //             fontFamily: 'Poppins',
-  //             fontSize: 18,
-  //             fontWeight: FontWeight.w600,
-  //             color: Color(0xFF111827)
-  //           )
-  //         ),
-  //         centerTitle: true,
-  //         automaticallyImplyLeading: false,
-  //         leading: Align(
-  //           alignment: Alignment.centerLeft,
-  //           child: IconButton(
-  //             padding: const EdgeInsets.only(left:15),
-  //             constraints: const BoxConstraints(),
-  //             icon: const Icon(
-  //               Icons.arrow_back_ios_new_rounded,
-  //               size: 16,
-  //               color: Color(0xFF111827)
-  //             ),
-  //             onPressed: () => Navigator.pop(context)
-  //           )
-  //         )
-  //       ),
-  //       body: Padding(
-  //         padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 24),
-  //       ),
-  //     );
-  //   }
 }
