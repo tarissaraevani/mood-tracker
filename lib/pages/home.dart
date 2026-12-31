@@ -73,58 +73,65 @@ class HomePage extends StatelessWidget {
               ),
             ),
 
-            Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              spacing: 8,
-              children: [
-              Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                spacing: 8,
+            Expanded(
+              child: ListView(
+                padding: EdgeInsets.only(bottom: 32),
                 children: [
-                  Text(
-                    'Hari ini',
-                    style: TextStyle(
-                      fontSize: 15,
-                      fontWeight: FontWeight.w600,
-                      color: Color(0xFF111827),
-                     ),
-                   ),
-                  MoodCard(mood: 'assets/moods/mood-excited.svg', title: 'Bersemangat', time: '14:20', text: 'Dapat kabar baik dari klien, semangat banget!'),
-                  MoodCard(mood: 'assets/moods/mood-calm.svg', title: 'Tenang', time: '11:00', text: 'Meditasi pagi terasa menenangkan'),
-                  MoodCard(mood: 'assets/moods/mood-happy.svg', title: 'Senang', time: '08:30', text: 'Meditasi pagi terasa menenangkan')
-                ]
-              )
-              ]
-            ),
+                    Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  spacing: 8,
+                  children: [
+                  Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    spacing: 8,
+                    children: [
+                      Text(
+                        'Hari ini',
+                        style: TextStyle(
+                          fontSize: 15,
+                          fontWeight: FontWeight.w600,
+                          color: Color(0xFF111827),
+                        ),
+                      ),
+                      MoodCard(mood: 'assets/moods/mood-excited.svg', title: 'Bersemangat', time: '14:20', text: 'Dapat kabar baik dari klien, semangat banget!'),
+                      MoodCard(mood: 'assets/moods/mood-calm.svg', title: 'Tenang', time: '11:00', text: 'Meditasi pagi terasa menenangkan'),
+                      MoodCard(mood: 'assets/moods/mood-happy.svg', title: 'Senang', time: '08:30', text: 'Meditasi pagi terasa menenangkan'),
+                      SizedBox(height: 32)
+                    ]
+                  )
+                  ]
+                ),
 
-            Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              spacing: 8,
-              children: [
-              Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                spacing: 8,
-                children: [
-                  Text(
-                    'Kemarin',
-                    style: TextStyle(
-                      fontSize: 15,
-                      fontWeight: FontWeight.w600,
-                      color: Color(0xFF111827),
-                     ),
-                   ),
-                  MoodCard(mood: 'assets/moods/mood-sad.svg', title: 'Sedih', time: '20:15', text: 'Kangen rumah tiba-tiba'),
-                  MoodCard(mood: 'assets/moods/mood-anxious.svg', title: 'Cemas', time: '09:00', text: 'Deadline bikin deg-degan')
-                ]
-              )
-              ]
+                Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  spacing: 8,
+                  children: [
+                  Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    spacing: 8,
+                    children: [
+                      Text(
+                        'Kemarin',
+                        style: TextStyle(
+                          fontSize: 15,
+                          fontWeight: FontWeight.w600,
+                          color: Color(0xFF111827),
+                        ),
+                      ),
+                      MoodCard(mood: 'assets/moods/mood-sad.svg', title: 'Sedih', time: '20:15', text: 'Kangen rumah tiba-tiba'),
+                      MoodCard(mood: 'assets/moods/mood-anxious.svg', title: 'Cemas', time: '09:00', text: 'Deadline bikin deg-degan'),
+                      SizedBox(height: 32)
+                    ]
+                  )
+                  ]
+                )              
+                ],
+              ),
             ),
-
-            Spacer(),
 
             Align(
               alignment: Alignment.centerRight,
